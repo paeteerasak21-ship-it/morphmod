@@ -1,0 +1,7 @@
+{
+  "key.morphmod.mode": "Toggle morph mode",
+  "key.morphmod.morph": "Morph into target",
+  "key.morphmod.swarm": "Swarm form",
+  "key.morphmod.warp": "Swarm teleport",
+  "key.category.morphmod.main": "Morph Mod"
+}
